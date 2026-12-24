@@ -1,42 +1,21 @@
-# Kubernetes Metrics Server
+# Kubernetes Metrics Server — Legacy Manifest Archive
 
-Metrics-server aggregates resource consumption data like CPU and memory usage for Kubernetes nodes, pods and containers. These metrics are collected from the API exposed by the Kubelet on each node.
+**Kubernetes · YAML · Metrics API · RBAC**
 
-The metrics server is commonly used by other Kubernetes add ons, such as the Horizontal Pod Autoscaler or the Kubernetes Dashboard. 
+Historical manifests for Kubernetes 1.7 and 1.8+ and a Docker build reference. Useful for studying the resource types involved in the metrics-server API aggregation architecture.
 
-It is not deployed by default.
+| Path | Purpose |
+| --- | --- |
+| [deploy/1.7](deploy/1.7) | Legacy APIService, RBAC and deployment examples |
+| [deploy/1.8+](deploy/1.8+) | Historical later-generation APIService, RBAC and service examples |
+| [deploy/docker](deploy/docker) | Historical container definition |
 
-## Deployment
-In order to deploy metrics-server in your kubernetes master machine clone https://github.com/MithunTechnologiesDevOps/metrics-server.git  and run the following command from
-the top-level directory(metrics-server) of this repository:
- 
-```console
-$ kubectl apply -f deploy/1.8+/
-```
+## Status
 
-## Usage
+These are old manifests, not a current supported metrics-server installation. API versions, images and permissions need review; do not apply to a modern cluster as-is. Use the official [metrics-server project](https://github.com/kubernetes-sigs/metrics-server) for version-compatible installation guidance. No cluster resources have been created or runtime-tested.
 
-```console
-# Display node metrics
-$ kubectl top nodes
+## Attribution
 
-# Display pod metrics
-$ kubectl top pods
-```
+Restored public fork of [metrics-server](https://github.com/shivarajkonnur45/metrics-server). Historical upstream contributors and commit history are retained. No independent authorship or production deployment is claimed.
 
-## User guide
-
-You can find the user guide in
-[the official Kubernetes documentation](https://kubernetes.io/docs/tasks/debug-application-cluster/resource-metrics-pipeline/).
-
-## Design
-
-The detailed design of the project can be found in the following docs:
-
-- [Metrics API](https://github.com/kubernetes/community/blob/master/contributors/design-proposals/instrumentation/resource-metrics-api.md)
-- [Metrics Server](https://github.com/kubernetes/community/blob/master/contributors/design-proposals/instrumentation/metrics-server.md)
-
-- [Metrics Server Git Hub](https://github.com/kubernetes-sigs/metrics-server.git)
-
-For the broader view of monitoring in Kubernetes take a look into
-[Monitoring architecture](https://github.com/kubernetes/community/blob/master/contributors/design-proposals/instrumentation/monitoring_architecture.md)
+[Engineering profile and project directory](https://github.com/shivarajknr1997-hub)
