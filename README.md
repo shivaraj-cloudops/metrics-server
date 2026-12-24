@@ -18,4 +18,4 @@ These are old manifests, not a current supported metrics-server installation. AP
 
 Restored public fork of [metrics-server](https://github.com/shivarajkonnur45/metrics-server). Historical upstream contributors and commit history are retained. No independent authorship or production deployment is claimed.
 
-[Engineering profile and project directory](https://github.com/shivarajknr1997-hub)
+[Engineering profile and project directory](https://github.com/shivaraj-cloudops)
